@@ -11,59 +11,43 @@ https://fr.investing.com/pro/NASDAQGS:AAPL/explorer/total_rev <br />
 https://www.apple.com/fr/environment/ <br />
 
 
-I.2. Green tech Apple<br />
-La Green Tech, contraction de "Green" (vert) et "Technology" (technologie), désigne l'application des nouvelles technologies au développement durable. Son objectif est de mettre l'innovation numérique au service de la protection de l'environnement. Elle s'attaque à des problématiques telles que la pénurie de ressources, la décarbonation de l'énergie et la promotion d'une économie responsable. On trouve également les termes d'Ecotech et de Cleantech pour illustrer cette idée.
-La Green Tech joue un rôle essentiel dans la transition vers un modèle plus durable. En Europe, par exemple, la part des énergies renouvelables devrait atteindre 27 % d'ici 2030, et les investissements dans la Green Tech ont été multipliés par six en France au cours des dix dernières années.Dans cette même perception d’avenir, Apple tente également de leur côté de s’investir pour dans ce combat écologique avec le projet Apple 2030:
-Pourquoi Apple s’enregistre dans le projet green tech ?
-Apple est plus proche que jamais de son objectif Apple 2030. Notre plan ambitieux, qui s’appuie sur des données scientifiques, vise la neutralité carbone dans l’ensemble de nos activités. “Nous voulons réduire de 75 % nos émissions de gaz à effet de serre par rapport à 2015, puis compenser les émissions restantes grâce à des solutions basées sur la nature qui répondent à des normes internationales strictes.”
-50% de leur eau réutilisé d’ici 2030 pour ainsi éviter un gaspillage important
-En 2016, nous avons commencé à utiliser de l’aluminium recyclé et bas carbone dans l’iPhone 6s. Aujourd’hui, l’aluminium recyclé est présent dans nos gammes iPhone, Apple Watch, Mac et iPad
-D’ici 2030, Apple a également pour projet la construction de parcs solaire et éoliens dans plusieurs pays d’Europe. Pour un investissement de 600 millions   de dollars, Apple espère à la fin de construction de ce projet la production de plus de 1 million de mégawattheures  d’électricité renouvelable.
-Et pour finir Apple a investi dans bras robotique servant à désassembler 36 modèles d’iphone pour réutiliser les pièces nommant cet investissement le “Projet Daisy”
-Apple favorise maintenant l’utilisation du cobalte pour leur batterie qui est 100% réutilisable et donc exploitable après le désassemblage par le projet Daisy
-Apple a annoncé avoir atteint un taux record de 30 % de matériaux recyclés dans l'ensemble de ses produits commercialisés en 2025. Cette réussite, ainsi que les autres avancées majeures partagées aujourd’hui, est le fruit du travail d’innovation de ses équipes et d’une étroite collaboration avec sa chaîne logistique dans le monde entier.
-L’entreprise a également atteint son objectif de supprimer le plastique de ses emballages. Les produits Apple sont désormais livrés dans des emballages à base de fibres, facilement recyclables par les clients directement chez eux.
-On note donc une réelle volonté de la part d’Apple à investir dans les innovations greentech grâce à ces réformes mises en place par l’entreprise. De plus, ces agissements du Leader sur le marché téléphonique mettra pression sur ces concurrents sur le marché à également investir dans ces innovations de leurs part pouvant ainsi déclencher un effet de chaîne.
-https://www.apple.com/fr/newsroom/2025/10/apple-expands-renewable-energy-projects-across-europe/
-http://cozynergy.com/conseils-subventions/la-green-tech-cest-quoi
-https://www.green.earth/net-zero/case-studies/apple-a-pioneer-in-carbon-neutrality
-II. Apple et son économie
-II.1. Analyse du marché
+'''II. Apple et son économie'''<br />
+''II.1. Analyse du marché''<br />
 MyStudies.com : https://ai.mystudies.com/blog/decryptage-economique/analyse-financiere-entreprise-apple-24-10-2022.html
 Apple possède 512 Apple store répartie dans 25 pays différents
-Chaque Apple store génère entre 80 et 100 millions de dollars par an.Mais la majeure partie de leur chiffre d'affaires provient des revendeur agréé tel que Amazon la Fnac etc….
-Sur le compte rendu de l’entreprise le 30 Juin 2026, l’entreprise a annoncé un chiffre d'affaires annuel de 466.823 milliards. Le même mois de l’année précédente Apple annonça un chiffre d'affaires de 416.16 milliards. Et également en 2024 et 2023 avec des chiffres d'affaires respectifs de 391 et 383 milliards.
-On obtient donc les statistiques suivantes :
-2026 : augmentation de 14.24% du chiffre d’affaire
-2025 : augmentation de 6.49% du chiffre d’affaire
-2024 : augmentation de 2.02% du chiffre d’affaire
-2023 : déclin de 2.8% du chiffre d’affaire
+Chaque Apple store génère entre 80 et 100 millions de dollars par an.Mais la majeure partie de leur chiffre d'affaires provient des revendeur agréé tel que Amazon la Fnac etc….<br />
+Sur le compte rendu de l’entreprise le 30 Juin 2026, l’entreprise a annoncé un chiffre d'affaires annuel de 466.823 milliards. Le même mois de l’année précédente Apple annonça un chiffre d'affaires de 416.16 milliards. Et également en 2024 et 2023 avec des chiffres d'affaires respectifs de 391 et 383 milliards.<br />
+On obtient donc les statistiques suivantes :<br />
+2026 : augmentation de 14.24% du chiffre d’affaire<br />
+2025 : augmentation de 6.49% du chiffre d’affaire<br />
+2024 : augmentation de 2.02% du chiffre d’affaire<br />
+2023 : déclin de 2.8% du chiffre d’affaire<br />
 (statistique de 2022 2021 non prises en comptes pour raison du contexte épidémique de ces périodes)
-On observe donc une croissance constante d’Apple et particulièrement marqué sur le bilan annuel de ces deux dernières années ce qui indique une hausse de l'intérêt que le publique porte aux services proposés par Apple. Ce qui leur permettra d’affirmer encore plus leurs positions dominante ( voir partie )sur le marché technologique grand publique
-https://www.apple.com/fr/newsroom/2026/07/apple-reports-third-quarter-results/
-https://www.macrotrends.net/stocks/charts/AAPL/apple/revenue
-https://iaecho.fr/profits-apple-2025-un-record-historique-pour-apple/
-https://companiesmarketcap.com/fr/#google_vignette
+On observe donc une croissance constante d’Apple et particulièrement marqué sur le bilan annuel de ces deux dernières années ce qui indique une hausse de l'intérêt que le publique porte aux services proposés par Apple. Ce qui leur permettra d’affirmer encore plus leurs positions dominante ( voir partie )sur le marché technologique grand publique<br />
+https://www.apple.com/fr/newsroom/2026/07/apple-reports-third-quarter-results/ <br />
+https://www.macrotrends.net/stocks/charts/AAPL/apple/revenue <br />
+https://iaecho.fr/profits-apple-2025-un-record-historique-pour-apple/ <br />
+https://companiesmarketcap.com/fr/#google_vignette <br />
 Apple se dispute la place de numéro un mondial avec Nvidia (varie selon les fluctuations boursière)
-Nvidia s’affirmait à 4415 milliards de dollars de capitalisation boursière contre 4213 milliards de dollars pour Apple selon les statistiques de capitalisation boursière du 15/09 à 9H20
-https://www.blogdumoderateur.com/chiffres-apple/
-Sources de revenus
-Apple revendique 2.5milliards de produit Apple(iphone, apple watch, mac etc) actifs en circulation dans le monde, dont 50% des iphones ( le reste étant Mac, Apple watch etc…)
-En Janvier 2026 IOS représente 30% de la totalité des systèmes d’exploitation utilisés.
-Et parmi l’ensemble des systèmes d’exploitation desktop dans le monde, Macios en représente 7% tandis que Safari est le second navigateur web le plus utilisé (17%)
-Apple a également diverses autres sources de revenus tel que Apple music, App store ou encore Apple TV
-https://9to5mac.com/2026/01/29/apple-reveals-it-has-2-5-billion-active-devices-around-the-world/?utm_source=gemini#:~:text=Apple%20reveals%20it%20has%202.5%20billion%20active,large%20part%20due%20to%20%E2%80%9Cstaggering%E2%80%9D%20iPhone%20demand.
-https://gs.statcounter.com/os-market-share
-https://counterpointresearch.com/en/insights/iphone-16-worlds-best-selling-smartphone-in-2025-apple-takes-7-spots-in-top-10-models?utm_source=gemini
+Nvidia s’affirmait à 4415 milliards de dollars de capitalisation boursière contre 4213 milliards de dollars pour Apple selon les statistiques de capitalisation boursière du 15/09 à 9H20 <br />
+https://www.blogdumoderateur.com/chiffres-apple/ <br />
+Sources de revenus<br />
+Apple revendique 2.5milliards de produit Apple(iphone, apple watch, mac etc) actifs en circulation dans le monde, dont 50% des iphones ( le reste étant Mac, Apple watch etc…)<br />
+En Janvier 2026 IOS représente 30% de la totalité des systèmes d’exploitation utilisés.<br />
+Et parmi l’ensemble des systèmes d’exploitation desktop dans le monde, Macios en représente 7% tandis que Safari est le second navigateur web le plus utilisé (17%)<br />
+Apple a également diverses autres sources de revenus tel que Apple music, App store ou encore Apple TV<br />
+https://9to5mac.com/2026/01/29/apple-reveals-it-has-2-5-billion-active-devices-around-the-world/?utm_source=gemini#:~:text=Apple%20reveals%20it%20has%202.5%20billion%20active,large%20part%20due%20to%20%E2%80%9Cstaggering%E2%80%9D%20iPhone%20demand.<br />
+https://gs.statcounter.com/os-market-share<br />
+https://counterpointresearch.com/en/insights/iphone-16-worlds-best-selling-smartphone-in-2025-apple-takes-7-spots-in-top-10-models?utm_source=gemini<br />
 Sur les 10 téléphones les plus vendu au monde en 2025 et 2024, 7 sont des iphones
 Apple occupe une position de marché dominante en ayant un quasi monopole sur le marché du téléphone
-En France :
+En France :<br />
 On retrouve 20 Apple Store ayant plus de 2500 employés
-Stratégie économique : donne la sensation aux clients de faire partie d’une communauté , rencontres annuelles organisées entre développeurs, clients (pros et grand public) et presse.
+Stratégie économique : donne la sensation aux clients de faire partie d’une communauté , rencontres annuelles organisées entre développeurs, clients (pros et grand public) et presse.<br />
 Apple arrive à créer un engouement et incite les clients à acheter systématiquement les derniers produits via une obsolescence programmée (maj ios de plus en plus conséquentes pour forcer les utilisateurs à abandonner leur ancien modèles pour des plus récents), mais encore grâce à l'écosystème bâti par les produits Apple au fil des années rendant leurs produits “interdépendants” et uniquement entre eux (exemple de l’Apple ne pouvant être exploité à 100% uniquement en compagnie d’un Iphone). Cette interdépendance entre les produits incite les consommateurs à acheter les éventuels produits manquants et de plus cela les dissuade de passer chez un concurrent potentiel.
-De plus, Apple organisent des conférences et autres meetings organisés (ex: Apple Expo à Paris, Salon Macworld Conference & Expo à Boston, NY ou San Francisco)
-Et de part cette vitesse de parution de nouveaux iPhones par an (2-3 par an sans compter les versions hauts de gammes de ces modèles) cela créer une pression pour ses consommateurs qui persistent à toujours vouloir les modèles un minimum récents  par “peur” de ne pas suivre le rythme.
-WIKIPEDIA (Louis-garden 13/09/2026)
+De plus, Apple organisent des conférences et autres meetings organisés (ex: Apple Expo à Paris, Salon Macworld Conference & Expo à Boston, NY ou San Francisco)<br />
+Et de part cette vitesse de parution de nouveaux iPhones par an (2-3 par an sans compter les versions hauts de gammes de ces modèles) cela créer une pression pour ses consommateurs qui persistent à toujours vouloir les modèles un minimum récents  par “peur” de ne pas suivre le rythme.<br />
+WIKIPEDIA (Louis-garden 13/09/2026)<br />
 II.2. Politique de prix
 Dès le début, Apple se positionne sur une gamme de produits à tarif élevé, par exemple dans les années 90, le macintosh coutait deux à trois fois plus cher qu’un pc après l’apparition de l’Intel Pentium. Cette politique tarifaire a freiné le développement du mac par rapport aux autres pc. apple propose une solution en 2005 avec le lancement le mac mini, un ordinateur de bureau plus petit (19,7 cm de côté et 3,6 cm de haut pour 1,22kg) faisant de lui le mac le plus abordable de l’histoire selon Steve Jobs; son prix de lancement étant compris entre 499€ (configuration standard) et 999€ (configuration mini serveur). Ces prix conséquents aboutissent à une marge de 25 à 30% au début des années 2000.(contre 8% voire moins en moyenne chez les autres fabricants. Actuellement, la moyenne se situe entre 11 et 21%)
 Réseau de distribution
