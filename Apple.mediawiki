@@ -49,14 +49,13 @@ WIKIPEDIA (Louis-garden 13/09/2026)<br />
 <br />MyStudies.com : https://ai.mystudies.com/blog/decryptage-economique/analyse-financiere-entreprise-apple-24-10-2022.html
 ''II.2. Politique de prix''
 Dès le début, Apple se positionne sur une gamme de produits à tarif élevé, par exemple dans les années 90, le macintosh coutait deux à trois fois plus cher qu’un pc après l’apparition de l’Intel Pentium. Cette politique tarifaire a freiné le développement du mac par rapport aux autres pc. apple propose une solution en 2005 avec le lancement le mac mini, un ordinateur de bureau plus petit (19,7 cm de côté et 3,6 cm de haut pour 1,22kg) faisant de lui le mac le plus abordable de l’histoire selon Steve Jobs; son prix de lancement étant compris entre 499€ (configuration standard) et 999€ (configuration mini serveur). Ces prix conséquents aboutissent à une marge de 25 à 30% au début des années 2000.(contre 8% voire moins en moyenne chez les autres fabricants. Actuellement, la moyenne se situe entre 11 et 21%)<br />
-''II.3. Réseau de distribution''
-Apple utilise un modèle de stratégie de développement vertical, c’est à dire qu’apple à le contrôle de son matériel (puces de silicium), ses logiciels (iOS, macOS) et ses points de vente (Apple Store) ce qui différencie l’entreprise de ses concurrents qui ne fabriquent pas l'entièreté de leurs produits (ex: Windows utilise des cartes graphiques NVIDIA et des processeurs Intel)
-Optimisation et évasion fiscale
-Opti/évasion fiscale:
-2000’s : site de cork (irlande) est petit à petit transformé. Ancien site de fabrication, le site devient le siège opérationnel, logistique et fiscal pour la zone EMEA (Europe Moyen Orient Afrique) tandis que la fabrication est délocalisée en chine.
+''II.3. Réseau de distribution''<br />
+Apple utilise un modèle de stratégie de développement vertical, c’est à dire qu’apple à le contrôle de son matériel (puces de silicium), ses logiciels (iOS, macOS) et ses points de vente (Apple Store) ce qui différencie l’entreprise de ses concurrents qui ne fabriquent pas l'entièreté de leurs produits (ex: Windows utilise des cartes graphiques NVIDIA et des processeurs Intel)<br />
+Optimisation et évasion fiscale<br />
+2000’s : site de cork (irlande) est petit à petit transformé. Ancien site de fabrication, le site devient le siège opérationnel, logistique et fiscal pour la zone EMEA (Europe Moyen Orient Afrique) tandis que la fabrication est délocalisée en chine.<br />
 Durant les années 2000 Apple déplace leurs siège opérationnelle, logistique et fiscal pour la zone europe/moyen orient en Irlande après arrangement sur l'impôt du bénéfice : l’entreprise trouva un terrain d’entente à 1% d’impôts en 2003 pour finalement arrivé à 0.005% en 2014
 En raison de cette arrangement illégal, la Cour de Justice de l’Union Européenne a condamné Apple à rembourser près de milliards d’euros 
-soit une estimation de 1 milliards d’euros qui ont dû être remboursés en 2024 donnant raison à l’Union Européenne.(source source2 en plus de la page wikipedia apple)
-2015 : apple déplace son domicile fiscal de sa filiale internationale anciennement en irlande vers l'île de jersey (paradis fiscal soit un transfert de 128 milliards de dollars de bénéfice imposés à 0%)
-(source source2)
-2018 : apple annonce un rapatriement de tout son argent à l’étranger vers les usa (avantage sur les impôts -> 15,5% impôts au lieu de 35% auparavant suite à une loi votée par le congrès américain) ce qui leur fait économiser 50 milliards de dollars d’impôts
+soit une estimation de 1 milliards d’euros qui ont dû être remboursés en 2024 donnant raison à l’Union Européenne.(source source2 en plus de la page wikipedia apple)<br />
+2015 : apple déplace son domicile fiscal de sa filiale internationale anciennement en irlande vers l'île de jersey (paradis fiscal soit un transfert de 128 milliards de dollars de bénéfice imposés à 0%)<br />
+(source<br />source2)<br />
+2018 : apple annonce un rapatriement de tout son argent à l’étranger vers les usa (avantage sur les impôts -> 15,5% impôts au lieu de 35% auparavant suite à une loi votée par le congrès américain) ce qui leur fait économiser 50 milliards de dollars d’impôts<br />
