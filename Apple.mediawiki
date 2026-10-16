@@ -3,14 +3,15 @@ I. Présentation d’Apple<br />
 
 I.1. Histoire d’Apple<br />
 En 1976, le 1er avril c’est la création d’Apple avec Steve Jobs, Steve Wozniak et Ronald Wayne dans le garage de la maison de Steve Jobs en Californie. Jobs étant un visionnaire en affaires et Wozniak ingénieur. Ils voulaient rendre l’informatique accessible à tous. De 1984 à 1997 c’est ce qu’on appelle l’Âge d’or d’Apple. Pendant cette période, la rivalité avec Microsoft se consolide aussi, tandis que Steve Jobs, l'un des fondateurs d’Apple qui se retrouve obligé de quitter Apple en 1985, car il était en désaccord sur la vision future d’Apple.
-En 1997 Apple est en difficulté et il décide de racheter NeXT une entreprise fondée par Steve Jobs après son départ. Il va donc être de retour chez Apple et progressivement  reprendre le contrôle jusqu'à devenir PDG.
-Il va donner une nouvelle ère pour Apple, avec une vision plus ambitieuse et une stratégie axée sur le design et l’expérience utilisateur. En 2007 vente des premiers Iphone. Ce nouveau modèle permet de donner à l’utilisateur un écosystème puissant, il génère beaucoup de revenus. Les ventes d’iPhone explosent. Et cela renforce la position d’Apple dans le marché des smartphones. l’Iphone permet de contribuer largement à la croissance et à l’influence d’Apple
-En 2011 Steve Jobs meurt et Tim Cook. Dans les années suivantes Apple développe de nouvelles gammes de produits comme l'Apple Watch et les AirPods.
-source : https://www.okamac.com/fr/blog/l-histoire-de-la-societe-d-apple-okamac-n64
-https://fr.investing.com/pro/NASDAQGS:AAPL/explorer/total_rev
-https://www.apple.com/fr/environment/   
+En 1997 Apple est en difficulté et il décide de racheter NeXT une entreprise fondée par Steve Jobs après son départ. Il va donc être de retour chez Apple et progressivement  reprendre le contrôle jusqu'à devenir PDG.<br />
+Il va donner une nouvelle ère pour Apple, avec une vision plus ambitieuse et une stratégie axée sur le design et l’expérience utilisateur. En 2007 vente des premiers Iphone. Ce nouveau modèle permet de donner à l’utilisateur un écosystème puissant, il génère beaucoup de revenus. Les ventes d’iPhone explosent. Et cela renforce la position d’Apple dans le marché des smartphones. l’Iphone permet de contribuer largement à la croissance et à l’influence d’Apple<br />
+En 2011 Steve Jobs meurt et Tim Cook. Dans les années suivantes Apple développe de nouvelles gammes de produits comme l'Apple Watch et les AirPods.<br />
+source : https://www.okamac.com/fr/blog/l-histoire-de-la-societe-d-apple-okamac-n64 <br />
+https://fr.investing.com/pro/NASDAQGS:AAPL/explorer/total_rev <br />
+https://www.apple.com/fr/environment/ <br />
 
-I.2. Green tech Apple
+
+I.2. Green tech Apple<br />
 La Green Tech, contraction de "Green" (vert) et "Technology" (technologie), désigne l'application des nouvelles technologies au développement durable. Son objectif est de mettre l'innovation numérique au service de la protection de l'environnement. Elle s'attaque à des problématiques telles que la pénurie de ressources, la décarbonation de l'énergie et la promotion d'une économie responsable. On trouve également les termes d'Ecotech et de Cleantech pour illustrer cette idée.
 La Green Tech joue un rôle essentiel dans la transition vers un modèle plus durable. En Europe, par exemple, la part des énergies renouvelables devrait atteindre 27 % d'ici 2030, et les investissements dans la Green Tech ont été multipliés par six en France au cours des dix dernières années.Dans cette même perception d’avenir, Apple tente également de leur côté de s’investir pour dans ce combat écologique avec le projet Apple 2030:
 Pourquoi Apple s’enregistre dans le projet green tech ?
