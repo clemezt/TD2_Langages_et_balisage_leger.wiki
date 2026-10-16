@@ -1,1 +1,142 @@
-Rédaction : 
+Dans l’époque où nous vivons nous devons nous servir du numérique qui est notre solution pour l’avenir, mais ce numérique a de plus en plus d’impact sur notre environnement. La création de tous ces appareils, avec les centres de données et l'accélération de création de nouveaux produits font de plus en plus de CO2. Pour cela, les entreprises de la tech sont de se doivent d'être plus présente au niveau écologique,les politiques publiques visent à enrayer la surconsommation de biens neufs.
+Pour cela nous avons trouvé que Apple est un cas intéressant car c’est l’une des entreprises les plus puissantes du monde, donc ses choix permettent avec son influence d’impacter tout le secteur. En 2020, Apple a donc annoncé qu’elle souhaitait atteindre une neutralité carbone sur l’ensemble de sa chaîne de production d’ici 2030, et elle essaye au maximum de mettre en avant son effort écologique dans sa communication.
+I. Présentation d’Apple
+I.1. Histoire d’Apple
+En 1976, le 1er avril c’est la création d’Apple avec Steve Jobs, Steve Wozniak et Ronald Wayne dans le garage de la maison de Steve Jobs en Californie. Jobs étant un visionnaire en affaires et Wozniak ingénieur. Ils voulaient rendre l’informatique accessible à tous. De 1984 à 1997 c’est ce qu’on appelle l’Âge d’or d’Apple. Pendant cette période, la rivalité avec Microsoft se consolide aussi, tandis que Steve Jobs, l'un des fondateurs d’Apple qui se retrouve obligé de quitter Apple en 1985, car il était en désaccord sur la vision future d’Apple.
+En 1997 Apple est en difficulté et il décide de racheter NeXT une entreprise fondée par Steve Jobs après son départ. Il va donc être de retour chez Apple et progressivement  reprendre le contrôle jusqu'à devenir PDG.
+Il va donner une nouvelle ère pour Apple, avec une vision plus ambitieuse et une stratégie axée sur le design et l’expérience utilisateur. En 2007 vente des premiers Iphone. Ce nouveau modèle permet de donner à l’utilisateur un écosystème puissant, il génère beaucoup de revenus. Les ventes d’iPhone explosent. Et cela renforce la position d’Apple dans le marché des smartphones. l’Iphone permet de contribuer largement à la croissance et à l’influence d’Apple
+En 2011 Steve Jobs meurt et Tim Cook. Dans les années suivantes Apple développe de nouvelles gammes de produits comme l'Apple Watch et les AirPods.
+source : https://www.okamac.com/fr/blog/l-histoire-de-la-societe-d-apple-okamac-n64
+https://fr.investing.com/pro/NASDAQGS:AAPL/explorer/total_rev
+https://www.apple.com/fr/environment/   
+
+I.2. Green tech Apple
+La Green Tech, contraction de "Green" (vert) et "Technology" (technologie), désigne l'application des nouvelles technologies au développement durable. Son objectif est de mettre l'innovation numérique au service de la protection de l'environnement. Elle s'attaque à des problématiques telles que la pénurie de ressources, la décarbonation de l'énergie et la promotion d'une économie responsable. On trouve également les termes d'Ecotech et de Cleantech pour illustrer cette idée.
+La Green Tech joue un rôle essentiel dans la transition vers un modèle plus durable. En Europe, par exemple, la part des énergies renouvelables devrait atteindre 27 % d'ici 2030, et les investissements dans la Green Tech ont été multipliés par six en France au cours des dix dernières années.Dans cette même perception d’avenir, Apple tente également de leur côté de s’investir pour dans ce combat écologique avec le projet Apple 2030:
+Pourquoi Apple s’enregistre dans le projet green tech ?
+Apple est plus proche que jamais de son objectif Apple 2030. Notre plan ambitieux, qui s’appuie sur des données scientifiques, vise la neutralité carbone dans l’ensemble de nos activités. “Nous voulons réduire de 75 % nos émissions de gaz à effet de serre par rapport à 2015, puis compenser les émissions restantes grâce à des solutions basées sur la nature qui répondent à des normes internationales strictes.”
+50% de leur eau réutilisé d’ici 2030 pour ainsi éviter un gaspillage important
+En 2016, nous avons commencé à utiliser de l’aluminium recyclé et bas carbone dans l’iPhone 6s. Aujourd’hui, l’aluminium recyclé est présent dans nos gammes iPhone, Apple Watch, Mac et iPad
+D’ici 2030, Apple a également pour projet la construction de parcs solaire et éoliens dans plusieurs pays d’Europe. Pour un investissement de 600 millions   de dollars, Apple espère à la fin de construction de ce projet la production de plus de 1 million de mégawattheures  d’électricité renouvelable.
+Et pour finir Apple a investi dans bras robotique servant à désassembler 36 modèles d’iphone pour réutiliser les pièces nommant cet investissement le “Projet Daisy”
+Apple favorise maintenant l’utilisation du cobalte pour leur batterie qui est 100% réutilisable et donc exploitable après le désassemblage par le projet Daisy
+Apple a annoncé avoir atteint un taux record de 30 % de matériaux recyclés dans l'ensemble de ses produits commercialisés en 2025. Cette réussite, ainsi que les autres avancées majeures partagées aujourd’hui, est le fruit du travail d’innovation de ses équipes et d’une étroite collaboration avec sa chaîne logistique dans le monde entier.
+L’entreprise a également atteint son objectif de supprimer le plastique de ses emballages. Les produits Apple sont désormais livrés dans des emballages à base de fibres, facilement recyclables par les clients directement chez eux.
+On note donc une réelle volonté de la part d’Apple à investir dans les innovations greentech grâce à ces réformes mises en place par l’entreprise. De plus, ces agissements du Leader sur le marché téléphonique mettra pression sur ces concurrents sur le marché à également investir dans ces innovations de leurs part pouvant ainsi déclencher un effet de chaîne.
+https://www.apple.com/fr/newsroom/2025/10/apple-expands-renewable-energy-projects-across-europe/
+http://cozynergy.com/conseils-subventions/la-green-tech-cest-quoi
+https://www.green.earth/net-zero/case-studies/apple-a-pioneer-in-carbon-neutrality
+II. Apple et son économie
+II.1. Analyse du marché
+MyStudies.com : https://ai.mystudies.com/blog/decryptage-economique/analyse-financiere-entreprise-apple-24-10-2022.html
+Apple possède 512 Apple store répartie dans 25 pays différents
+Chaque Apple store génère entre 80 et 100 millions de dollars par an.Mais la majeure partie de leur chiffre d'affaires provient des revendeur agréé tel que Amazon la Fnac etc….
+Sur le compte rendu de l’entreprise le 30 Juin 2026, l’entreprise a annoncé un chiffre d'affaires annuel de 466.823 milliards. Le même mois de l’année précédente Apple annonça un chiffre d'affaires de 416.16 milliards. Et également en 2024 et 2023 avec des chiffres d'affaires respectifs de 391 et 383 milliards.
+On obtient donc les statistiques suivantes :
+2026 : augmentation de 14.24% du chiffre d’affaire
+2025 : augmentation de 6.49% du chiffre d’affaire
+2024 : augmentation de 2.02% du chiffre d’affaire
+2023 : déclin de 2.8% du chiffre d’affaire
+(statistique de 2022 2021 non prises en comptes pour raison du contexte épidémique de ces périodes)
+On observe donc une croissance constante d’Apple et particulièrement marqué sur le bilan annuel de ces deux dernières années ce qui indique une hausse de l'intérêt que le publique porte aux services proposés par Apple. Ce qui leur permettra d’affirmer encore plus leurs positions dominante ( voir partie )sur le marché technologique grand publique
+https://www.apple.com/fr/newsroom/2026/07/apple-reports-third-quarter-results/
+https://www.macrotrends.net/stocks/charts/AAPL/apple/revenue
+https://iaecho.fr/profits-apple-2025-un-record-historique-pour-apple/
+https://companiesmarketcap.com/fr/#google_vignette
+Apple se dispute la place de numéro un mondial avec Nvidia (varie selon les fluctuations boursière)
+Nvidia s’affirmait à 4415 milliards de dollars de capitalisation boursière contre 4213 milliards de dollars pour Apple selon les statistiques de capitalisation boursière du 15/09 à 9H20
+https://www.blogdumoderateur.com/chiffres-apple/
+Sources de revenus
+Apple revendique 2.5milliards de produit Apple(iphone, apple watch, mac etc) actifs en circulation dans le monde, dont 50% des iphones ( le reste étant Mac, Apple watch etc…)
+En Janvier 2026 IOS représente 30% de la totalité des systèmes d’exploitation utilisés.
+Et parmi l’ensemble des systèmes d’exploitation desktop dans le monde, Macios en représente 7% tandis que Safari est le second navigateur web le plus utilisé (17%)
+Apple a également diverses autres sources de revenus tel que Apple music, App store ou encore Apple TV
+https://9to5mac.com/2026/01/29/apple-reveals-it-has-2-5-billion-active-devices-around-the-world/?utm_source=gemini#:~:text=Apple%20reveals%20it%20has%202.5%20billion%20active,large%20part%20due%20to%20%E2%80%9Cstaggering%E2%80%9D%20iPhone%20demand.
+https://gs.statcounter.com/os-market-share
+https://counterpointresearch.com/en/insights/iphone-16-worlds-best-selling-smartphone-in-2025-apple-takes-7-spots-in-top-10-models?utm_source=gemini
+Sur les 10 téléphones les plus vendu au monde en 2025 et 2024, 7 sont des iphones
+Apple occupe une position de marché dominante en ayant un quasi monopole sur le marché du téléphone
+En France :
+On retrouve 20 Apple Store ayant plus de 2500 employés
+Stratégie économique : donne la sensation aux clients de faire partie d’une communauté , rencontres annuelles organisées entre développeurs, clients (pros et grand public) et presse.
+Apple arrive à créer un engouement et incite les clients à acheter systématiquement les derniers produits via une obsolescence programmée (maj ios de plus en plus conséquentes pour forcer les utilisateurs à abandonner leur ancien modèles pour des plus récents), mais encore grâce à l'écosystème bâti par les produits Apple au fil des années rendant leurs produits “interdépendants” et uniquement entre eux (exemple de l’Apple ne pouvant être exploité à 100% uniquement en compagnie d’un Iphone). Cette interdépendance entre les produits incite les consommateurs à acheter les éventuels produits manquants et de plus cela les dissuade de passer chez un concurrent potentiel.
+De plus, Apple organisent des conférences et autres meetings organisés (ex: Apple Expo à Paris, Salon Macworld Conference & Expo à Boston, NY ou San Francisco)
+Et de part cette vitesse de parution de nouveaux iPhones par an (2-3 par an sans compter les versions hauts de gammes de ces modèles) cela créer une pression pour ses consommateurs qui persistent à toujours vouloir les modèles un minimum récents  par “peur” de ne pas suivre le rythme.
+WIKIPEDIA (Louis-garden 13/09/2026)
+II.2. Politique de prix
+Dès le début, Apple se positionne sur une gamme de produits à tarif élevé, par exemple dans les années 90, le macintosh coutait deux à trois fois plus cher qu’un pc après l’apparition de l’Intel Pentium. Cette politique tarifaire a freiné le développement du mac par rapport aux autres pc. apple propose une solution en 2005 avec le lancement le mac mini, un ordinateur de bureau plus petit (19,7 cm de côté et 3,6 cm de haut pour 1,22kg) faisant de lui le mac le plus abordable de l’histoire selon Steve Jobs; son prix de lancement étant compris entre 499€ (configuration standard) et 999€ (configuration mini serveur). Ces prix conséquents aboutissent à une marge de 25 à 30% au début des années 2000.(contre 8% voire moins en moyenne chez les autres fabricants. Actuellement, la moyenne se situe entre 11 et 21%)
+Réseau de distribution
+Apple utilise un modèle de stratégie de développement vertical, c’est à dire qu’apple à le contrôle de son matériel (puces de silicium), ses logiciels (iOS, macOS) et ses points de vente (Apple Store) ce qui différencie l’entreprise de ses concurrents qui ne fabriquent pas l'entièreté de leurs produits (ex: Windows utilise des cartes graphiques NVIDIA et des processeurs Intel)
+Optimisation et évasion fiscale
+Opti/évasion fiscale:
+2000’s : site de cork (irlande) est petit à petit transformé. Ancien site de fabrication, le site devient le siège opérationnel, logistique et fiscal pour la zone EMEA (Europe Moyen Orient Afrique) tandis que la fabrication est délocalisée en chine.
+Durant les années 2000 Apple déplace leurs siège opérationnelle, logistique et fiscal pour la zone europe/moyen orient en Irlande après arrangement sur l'impôt du bénéfice : l’entreprise trouva un terrain d’entente à 1% d’impôts en 2003 pour finalement arrivé à 0.005% en 2014
+En raison de cette arrangement illégal, la Cour de Justice de l’Union Européenne a condamné Apple à rembourser près de milliards d’euros 
+soit une estimation de 1 milliards d’euros qui ont dû être remboursés en 2024 donnant raison à l’Union Européenne.(source source2 en plus de la page wikipedia apple)
+2015 : apple déplace son domicile fiscal de sa filiale internationale anciennement en irlande vers l'île de jersey (paradis fiscal soit un transfert de 128 milliards de dollars de bénéfice imposés à 0%)
+(source source2)
+2018 : apple annonce un rapatriement de tout son argent à l’étranger vers les usa (avantage sur les impôts -> 15,5% impôts au lieu de 35% auparavant suite à une loi votée par le congrès américain) ce qui leur fait économiser 50 milliards de dollars d’impôts
+(source source2)
+III. Engagement écologique
+III.1. Innovation écologique d’Apple
+WIKIPEDIA (Louis-garden 13/09/2026)
+Les méthodes classiques de recyclage électronique peinent à séparer et identifier correctement les composants, ce qui entraîne un gaspillage massif de ressources et de précieux matériaux. Pour résoudre ce problème, nous avons développé A.R.I.S. (Automated Recycling Identification System), un trieur portable et économique pensé pour traiter les déchets électroniques broyés.
+Concrètement, le système s'appuie sur un modèle YOLOx capable de trier en temps réel les métaux, les plastiques et les cartes électroniques, garantissant une inférence rapide sans sacrifier la précision. Nos tests affichent des résultats solides : une précision globale de 90 %, un mAP de 82,2 % et une pureté de tri de 84 %.
+En combinant vision par ordinateur et techniques de tri classiques, A.R.I.S. rend le recyclage avancé plus accessible et nettement plus performant. Cette innovation s'inscrit dans une démarche globale pour allonger la durée de vie des équipements, dynamiser les filières de reprise et limiter l'empreinte écologique de la filière.
+https://machinelearning.apple.com/research/automated-recycling-identification-system
+https://www.apple.com/fr/environment/
+https://www.apple.com/fr/newsroom/2026/04/apple-accelerates-progress-with-highest-ever-recycled-material-in-its-products/?utm_source=gemini
+III.2. Apple et le Greenwashing
+Le 26 août 2025, un tribunal régional de Francfort a interdit à Apple d’utiliser la mention “produit CO₂ -neutre” dans sa publicité sur l’Apple Watch. (Déclenché par une plainte de l’ONG Deutsch Umwelthilfe (DUH))
+Le tribunal régional de Francfort estime que la promesse publicitaire reposait sur des fondements fragiles car selon les juges, 75% du terrain pour le projet de plantation d’eucalyptus mené au Paraguay n'était garanti que jusqu’en 2029. Par conséquent, il accuse Apple de greenwashing.
+Le greenwashing est une méthode marketing consistant à faire de la publicité mensongère d’un ou plusieurs produits sous prétexte que ce/ces produits sont “éco responsables” comme l'explique ce site de greenpeace.
+https://www.greenpeace.fr/greenwashing-definition/
+Être écoresponsable c'est d'intégrer des mesures de protection de l’environnement dans ses activités. Donc dans le cadre des produits, ils ont été fabriqués en minimisant leurs impacts sur l’environnement comme le rejet de carbone lors de leurs productions.
+https://greenly.earth/blog/guide-entreprise/comment-devient-on-une-entreprise-ecoresponsable
+D'après le site web ci-dessous, Apple utilise l’obsolescence programmée notamment l’obsolescence esthétique, en incitant ces consommateurs à vouloir acheter leur dernier produit par effet de mode comme leurs Iphones, qui ont une durée de vie moyenne de 4 à 7 ans et ayant des mise à jour majeur durant au maximum 6 ans après la sortie du modèle.
+De plus, en 2017 Apple est accusé d’obsolescence programmée. On accuse l'entreprise de réduire les performances de leurs iphones afin de pousser ces consommateur à acheter un nouvel iphone. L’entreprise se défend en justifiant cette action comme pour préserver la batterie vieillissante de ces appareils. Ce qui a valut par la suite le changement des batteries d'une grande partie des Iphones et aussi le dédommagement de certaines clients.
+L'obsolescence programmée est l'ensemble de techniques visant à réduire la durée de vie et/ou d’utilisation d’un produit pour en favoriser l’achat d’un nouveau.
+https://www.cyber-jay.fr/infos-tendances-tech/apple-et-obsolescence-programmee-ce-quil-faut-savoir-avant-dacheter
+Apple pousserait ses consommateurs à acheter leur dernier produit comme leurs Iphones, sous prétexte qu’il y a de nouvelles fonctionnalités en plus. Des fonctionnalités qui ne sont parfois que intégrées dans le modèle lui-même. Par exemple, le bouton en plus sur le côté des iphones 16 permettant de le formater pour faire une action ou la 5G.
+Donc rendant les anciens modèles d’Iphone parfois obsolètes, incompatibles et démodés comparés aux nouvelles.
+Mais aussi, il y a un espace de stockage demandé qui est conséquent, à cause des IOS qui sont lourds pouvant aller jusqu’à une dizaine de Go. Il y a notamment aussi les besoins de l’utilisateur qui sont à prendre en compte, comme pour un besoin professionnel, impliquant une grande batterie et un grand stockage pouvant gérer le multitâche ou les données des logiciels qui deviennent de plus en plus lourd au file du temps comme les réseaux sociaux type TikTok, Instagram.
+https://www.rse-magazine.com/une-pub-pour-lapple-watch-epinglee-pour-greenwashing/
+https://www.cyber-jay.fr/infos-tendances-tech/apple-et-obsolescence-programmee-ce-quil-faut-savoir-avant-dacheter
+IV. Problèmes : Économiques, sociaux et politiques
+-source: https://www.challenges.fr/economie/la-domination-de-la-tech-sur-les-marches-est-elle-dangereuse_605400
+https://www.journaldugeek.com/2022/10/17/le-chiffre-daffaires-dapple-depasse-le-pib-de-nombreux-pays/
+IV.1. Problèmes économiques
+Des problèmes économiques sur les monopoles notamment proviennent du chiffre d’affaires d’Apple. En effet celui d'Apple est de 416,1 milliard de dollars et si on le compare au PIB ( produit intérieur brut ) de l’Amérique, étant de 30 770 milliards de dollars. Alors on trouve que le chiffre d'affaires d' Apple représente environ 1,4% du PIB d'Amérique. Pour illustrer cela on peut dire que ça représente Apple comme étant à la place parmi les pays classés par PIB. Une entreprise toute seule qui arrive à de telles statistiques et revenue amène donc des nouveaux problèmes comme dit auparavant.
+Ils étouffent les start-up qui voudraient s’introduire sur leur marché. Pour cela, il applique une dominance qui peut être comparée à un monopole dans certains cas. Sinon Apple peut aussi simplement racheter ses rivaux et donc effacer la concurrence. Cette méthode ralentit l’innovation technologique globale.
+Il y a aussi un problème au niveau des impôts. car en effet bien que leurs chiffre d’affaires soit tel ils utilisent des techniques pour minimiser leurs impôts. Pour cela, une partie de la richesse d’Apple est stockée ou bien générée dans des filiales qui se situent à l’étranger. Car les impôts aux États-Unis sont bien plus importants. On peut dire que ce manque à gagner fiscal pour l'État américain est disproportionné par rapport à la place que l'entreprise occupe dans l'économie du pays.
+Un abus de position dominante : Acte illégal d’une entreprise posant un quasi monopole sur un marché qui vise à évincer/ limiter la main d'œuvre des concurrents sur ce dit marché.
+-citation :“Certaines de ces entreprises comme Google sont devenues tellement prédominantes sur leurs marchés qu'elles approchent d'une situation de monopole et suscitent une surveillance accrue de la part des régulateurs, "ce qui finira par ralentir leur croissance", estime Mme Ogg. Les investisseurs doivent aussi, selon elle, rééquilibrer régulièrement leur portefeuille afin que les groupes du secteur tech, qui grandissent plus vite que les autres, y conservent toujours à peu près la même
+proportion. Par ailleurs, "toute entreprise technologique peut à tout moment être dépassée par une version un peu meilleure du produit qu'elle propose", remarque Russ Koesterich de BlackRock. "Juste avant la crise financière, Nokia représentait 45% sur le marché des smartphones, l'iPhone avait moins d'un an et Facebook venait à peine d'être inventé dans un dortoir", rappelle-t-il. L'innovation est imprévisible. Mais, "le secteur dans son ensemble continue d'être incroyablement rentable", insiste-t-il. “
+d’après le journal  Challenges (source)
+-exemples :
+Actes d'abus de position dominante de la part d' Apple :
+Ecouteurs iphone filaires uniquement pour iphone
+Appareils Apple ayant leur propre chargeur, nécessité de l’intervention de l’union européenne pour y remédier
+Apple watch pouvant être connecté uniquement avec des appareils iphone
+IV.2. Problèmes sociaux
+-inégalité sociale : Ségrégation par le pouvoir d'achat. L'accès aux outils technologiques les plus performants, indispensables pour certaines études ou le travail, est restreint aux classes aisées
+marque de luxe, jugement
+Création d’une pression sociale  : “mépris” envers ceux ne possédant pas d’iphone -> iphone étant devenue un “indicateur de situation social” de pars leur prix + leur position majoritaire sur le marché téléphonique rendant la possession d’un iphone (récent) une norme (voir obligation)
+IV.3. Problèmes politiques
+Il y a encore un fois un problème de monopole ou de semblant de monopole comme par exemple par le passé quand Apple ont été forcés par l’union européenne de passer leurs chargeur en usb C.
+Les conditions de travail dans certaines filiales à l’étranger peuvent amener des problèmes par rapport au code du travail d'Amérique, protection de données / confidentialité de la vie privée que l’on va développer par la suite.
+Pour les rares heures qu’il leur reste pour se reposer, d’après China Labor Watch l’ONG qui a dénoncé ces pratiques misérables, ils les passent de la “dortoirs de surchargés et insalubres de l’entreprise, aux lits infestés de punaises”. Durant ces journées interminables, les employés sont en outre mis au contact de substances toxiques, telles que du mercure ou de l’arsenic sans avoir été au préalable informés des dangers qu’ils encourent. Quant aux rares heures qu’il leur reste pour se reposer, d’après China Labor Watch, l’ONG qui a dénoncé ces pratiques misérables, ils les passent dans les “dortoires de surchargés et insalubres de l’entreprise; aux lits infestés de punaises”.
+https://www.rtbf.be/article/la-face-cachee-d-apple-le-geant-informatique-a-l-ethique-douteuse-11162779
+IV.4. Protection de la vie privée et des données
+https://www.mirabaud.com/fr/the-view/detail-dune-actualite/article/le-combat-philosophique-et-economique-dapple-pour-la-protection-de-la-vie-privee
+-Apple s’engage à collecter le moins de données possible sur ses utilisateurs en rendant ses appareils hardware plus « intelligents » : à la place d’être envoyées à Apple, les données, comme celles de l’application Health, sont cryptées et stockées au maximum sur l’iPhone
+-problème : les données de millions de résidents chinois (messages, photos, documents) sont stockées dans les centres de données d’Apple en Chine. Et ils sont accessibles au gouvernement. Apple se défend en disant appliquer strictement les lois du pays en matière de cyber sécurité.
+
+-Introduction
+Créée le premier avril 1976 à Los Altos en Californie par Steve Jobs, Steve Wozniak et Ronald Wayne, Apple (anciennement Apple Computer) est une entreprise multinationale américaine spécialisée dans la création et la vente de produits électroniques qui s’est imposée au fil des années en tant que géant du numérique. La marque à la pomme fait partie des cinq firmes américaines qui dominent le marché du numérique (GAFAM ou GAMAM) et fait concurrence à Google, Facebook (ou Meta), Amazon et Microsoft. Historiquement, Apple compte trois fondateurs mais aujourd’hui c’est surtout le nom de Steve Jobs que l’on retient et ce n’est pas un hasard. Steve Wozniak bien qu’il soit brillant détestait la notoriété et le monde des affaires quant à Ronald Wayne, il a vendu ses 10% de parts pour 800$ douze jours après la création de la marque, paniqué par le risque financier. Cependant, Steve Jobs n’a pas toujours eu la reconnaissance ultime, en effet, suite à des ventes décevantes du premier Macintosh en 1984 et des tensions en interne avec l’administration et John Sculley (arrivé de Pepsi peu de temps avant en tant que PDG sur demande de Steve Jobs lui-même) l’américain quittera l’aventure en 1985. Il revient en 1997 pour reprendre la direction de l’entreprise qui était au bord de la faillite avec une stratégie en tête. Il va faire le tri dans les produits en supprimant 70% des projets en cours pour décider de se focaliser sur quatre produits: deux ordinateurs fixes et deux autres portables pour attirer le grand public comme les professionnels. L’américain va également se rapprocher de son concurrent direct Bill Gates. Steve Jobs va négocier un investissement de 150 millions de dollars de Microsoft, investissement qui servira à la recherche, la conception et la production de l’iMac G3, le premier ordinateur tout-en-un conçu par Apple qui sortira en 1998, connaissant un véritable succès commercial pour sauver l’entreprise (800 000 ventes la première année). Les versions les plus récentes du produit restent une des meilleures ventes de la marque à la pomme encore aujourd’hui. La multinationale va ensuite enchaîner les réussites commerciales avec :
+L’iPod en 2001, un baladeur numérique (leader du marché avec plus de 275M de ventes),
+Le premier iPhone en 2007, un smartphone qui évoluera au fil des années jusqu’à hisser Apple en tant que leader du marché en 2023 (avec un total de ventes dépassant les 3 milliards entre 2007 et 2025) devant Samsung
+L’iPad, une tablette vendue plus de 800M de fois depuis sa création en 2010
+L’Apple Watch, une montre connectée sortie en 2015 qui comptabilise plus de 100M d’utilisateurs actifs en 2020
+Les AirPods, des écouteurs sans fils (puis déclinés en casque sans fil) sortis en 2016 atteignant les 78,3M de ventes au premier trimestre de 2025)
+Seule leur dernière innovation; l’Apple Vision Pro, un casque de réalité mixte (même principe que la réalité virtuelle mais il n’y a pas d’immersion dans un monde virtuel) ne connaît pas un grand succès puisque ses ventes sont estimées aux alentours de 600 000 produits depuis sa création, il ne s’agit pas pour autant d’un échec commercial mais les ventes ne sont pas au niveau de celles d’autres produits Apple.
