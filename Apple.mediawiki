@@ -1,4 +1,4 @@
-I. Présentation d’Apple
+I. Présentation d’Apple \n
 I.1. Histoire d’Apple
 En 1976, le 1er avril c’est la création d’Apple avec Steve Jobs, Steve Wozniak et Ronald Wayne dans le garage de la maison de Steve Jobs en Californie. Jobs étant un visionnaire en affaires et Wozniak ingénieur. Ils voulaient rendre l’informatique accessible à tous. De 1984 à 1997 c’est ce qu’on appelle l’Âge d’or d’Apple. Pendant cette période, la rivalité avec Microsoft se consolide aussi, tandis que Steve Jobs, l'un des fondateurs d’Apple qui se retrouve obligé de quitter Apple en 1985, car il était en désaccord sur la vision future d’Apple.
 En 1997 Apple est en difficulté et il décide de racheter NeXT une entreprise fondée par Steve Jobs après son départ. Il va donc être de retour chez Apple et progressivement  reprendre le contrôle jusqu'à devenir PDG.
