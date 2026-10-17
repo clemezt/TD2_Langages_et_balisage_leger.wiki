@@ -29,7 +29,7 @@ https://companiesmarketcap.com/fr/#google_vignette <br />
 Apple se dispute la place de numéro un mondial avec Nvidia (varie selon les fluctuations boursière)
 Nvidia s’affirmait à 4415 milliards de dollars de capitalisation boursière contre 4213 milliards de dollars pour Apple selon les statistiques de capitalisation boursière du 15/09 à 9H20 <br />
 https://www.blogdumoderateur.com/chiffres-apple/ <br />
-Sources de revenus<br />
+''II.2 Sources de revenus<br />''
 Apple revendique 2.5milliards de produit Apple(iphone, apple watch, mac etc) actifs en circulation dans le monde, dont 50% des iphones ( le reste étant Mac, Apple watch etc…)<br />
 En Janvier 2026 IOS représente 30% de la totalité des systèmes d’exploitation utilisés.<br />
 Et parmi l’ensemble des systèmes d’exploitation desktop dans le monde, Macios en représente 7% tandis que Safari est le second navigateur web le plus utilisé (17%)<br />
@@ -45,17 +45,20 @@ Stratégie économique : donne la sensation aux clients de faire partie d’une 
 Apple arrive à créer un engouement et incite les clients à acheter systématiquement les derniers produits via une obsolescence programmée (maj ios de plus en plus conséquentes pour forcer les utilisateurs à abandonner leur ancien modèles pour des plus récents), mais encore grâce à l'écosystème bâti par les produits Apple au fil des années rendant leurs produits “interdépendants” et uniquement entre eux (exemple de l’Apple ne pouvant être exploité à 100% uniquement en compagnie d’un Iphone). Cette interdépendance entre les produits incite les consommateurs à acheter les éventuels produits manquants et de plus cela les dissuade de passer chez un concurrent potentiel.
 De plus, Apple organisent des conférences et autres meetings organisés (ex: Apple Expo à Paris, Salon Macworld Conference & Expo à Boston, NY ou San Francisco)<br />
 Et de part cette vitesse de parution de nouveaux iPhones par an (2-3 par an sans compter les versions hauts de gammes de ces modèles) cela créer une pression pour ses consommateurs qui persistent à toujours vouloir les modèles un minimum récents  par “peur” de ne pas suivre le rythme.<br />
-WIKIPEDIA (Louis-garden 13/09/2026)<br />
-<br />MyStudies.com : https://ai.mystudies.com/blog/decryptage-economique/analyse-financiere-entreprise-apple-24-10-2022.html
-''II.2. Politique de prix''
+https://fr.wikipedia.org/wiki/Apple<br />
+https://ai.mystudies.com/blog/decryptage-economique/analyse-financiere-entreprise-apple-24-10-2022.html<br />
+''II.2. Politique de prix''<br />
 Dès le début, Apple se positionne sur une gamme de produits à tarif élevé, par exemple dans les années 90, le macintosh coutait deux à trois fois plus cher qu’un pc après l’apparition de l’Intel Pentium. Cette politique tarifaire a freiné le développement du mac par rapport aux autres pc. apple propose une solution en 2005 avec le lancement le mac mini, un ordinateur de bureau plus petit (19,7 cm de côté et 3,6 cm de haut pour 1,22kg) faisant de lui le mac le plus abordable de l’histoire selon Steve Jobs; son prix de lancement étant compris entre 499€ (configuration standard) et 999€ (configuration mini serveur). Ces prix conséquents aboutissent à une marge de 25 à 30% au début des années 2000.(contre 8% voire moins en moyenne chez les autres fabricants. Actuellement, la moyenne se situe entre 11 et 21%)<br />
+https://fr.wikipedia.org/wiki/Apple <br />
 ''II.3. Réseau de distribution''<br />
 Apple utilise un modèle de stratégie de développement vertical, c’est à dire qu’apple à le contrôle de son matériel (puces de silicium), ses logiciels (iOS, macOS) et ses points de vente (Apple Store) ce qui différencie l’entreprise de ses concurrents qui ne fabriquent pas l'entièreté de leurs produits (ex: Windows utilise des cartes graphiques NVIDIA et des processeurs Intel)<br />
-Optimisation et évasion fiscale<br />
+https://fr.wikipedia.org/wiki/Apple<br />
+''II.4. Optimisation et évasion fiscale''<br />
 2000’s : site de cork (irlande) est petit à petit transformé. Ancien site de fabrication, le site devient le siège opérationnel, logistique et fiscal pour la zone EMEA (Europe Moyen Orient Afrique) tandis que la fabrication est délocalisée en chine.<br />
 Durant les années 2000 Apple déplace leurs siège opérationnelle, logistique et fiscal pour la zone europe/moyen orient en Irlande après arrangement sur l'impôt du bénéfice : l’entreprise trouva un terrain d’entente à 1% d’impôts en 2003 pour finalement arrivé à 0.005% en 2014
 En raison de cette arrangement illégal, la Cour de Justice de l’Union Européenne a condamné Apple à rembourser près de milliards d’euros 
 soit une estimation de 1 milliards d’euros qui ont dû être remboursés en 2024 donnant raison à l’Union Européenne.(source source2 en plus de la page wikipedia apple)<br />
 2015 : apple déplace son domicile fiscal de sa filiale internationale anciennement en irlande vers l'île de jersey (paradis fiscal soit un transfert de 128 milliards de dollars de bénéfice imposés à 0%)<br />
-(source<br />source2)<br />
 2018 : apple annonce un rapatriement de tout son argent à l’étranger vers les usa (avantage sur les impôts -> 15,5% impôts au lieu de 35% auparavant suite à une loi votée par le congrès américain) ce qui leur fait économiser 50 milliards de dollars d’impôts<br />
+https://www.lemonde.fr/economie/article/2024/09/10/apple-doit-rembourser-13-milliards-d-euros-d-impots-a-l-irlande-ou-la-victoire-de-l-ue-sur-l-optimisation-fiscale-des-grands-groupes_6311698_3234.html<br />
+https://fr.wikipedia.org/wiki/Apple
